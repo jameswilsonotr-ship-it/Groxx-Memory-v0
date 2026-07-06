@@ -1,0 +1,6 @@
+{
+  "name": "Project Liv Orchestrator",
+  "description": "A memory engineering and voice latency control center for Project Liv, featuring interactive logs scrubbing, latency profiling, and deployable code scaffolds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
